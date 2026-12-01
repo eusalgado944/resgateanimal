@@ -1,0 +1,32 @@
+public class Animal {
+    private String nome;
+    private String especie;
+    private int idade;
+    private boolean disponivel;
+
+    public Animal(String nome, String especie, int idade) {
+        this.nome = nome;
+        this.especie = especie;
+        this.idade = idade;
+        this.disponivel = true;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public boolean isDisponivel() {
+        return disponivel;
+    }
+
+    public void adotar() {
+        this.disponivel = false;
+    }
+
+    public void exibirInformacoes() {
+        System.out.println("Nome: " + nome);
+        System.out.println("Espécie: " + especie);
+        System.out.println("Idade: " + idade);
+        System.out.println("Disponível: " + (disponivel ? "Sim" : "Não"));
+    }
+}
